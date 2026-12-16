@@ -1,0 +1,35 @@
+{
+  "name": "finecss",
+  "version": "0.0.1",
+  "description": "CSS reset and normalize snippets",
+  "keywords": [
+    "css",
+    "reset",
+    "normalize",
+    "stylesheet"
+  ],
+  "license": "MIT",
+  "author": "Hsan Jaballi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hsanJaballi/finecss.git"
+  },
+  "homepage": "https://github.com/hsanJaballi/finecss#readme",
+  "bugs": {
+    "url": "https://github.com/hsanJaballi/finecss/issues"
+  },
+  "files": [
+    "reset.css",
+    "normalize.css",
+    "README.md",
+    "LICENSE"
+  ],
+  "style": "reset.css",
+  "exports": {
+    ".": "./reset.css",
+    "./normalize.css": "./normalize.css"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}

@@ -12,11 +12,11 @@
   "author": "Hsan Jaballi",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hsanJaballi/finecss.git"
+    "url": "git+https://github.com/hsanJaballi/justcss.git"
   },
-  "homepage": "https://github.com/hsanJaballi/finecss#readme",
+  "homepage": "https://github.com/hsanJaballi/justcss#readme",
   "bugs": {
-    "url": "https://github.com/hsanJaballi/finecss/issues"
+    "url": "https://github.com/hsanJaballi/justcss/issues"
   },
   "files": [
     "reset.css",

@@ -1,4 +1,4 @@
-# finecss 
+# justcss 
 
 A lightweight CSS reset that normalizes cross-browser defaults, box sizing, typography, and form controls while keeping your styles predictable.
 
@@ -12,7 +12,7 @@ A lightweight CSS reset that normalizes cross-browser defaults, box sizing, typo
 ## Installation
 
 ```bash
-npm install finecss 
+npm install justcss
 ```
 
 ## Usage
@@ -22,7 +22,7 @@ npm install finecss
 Import it at the top of your main stylesheet before your own styles:
 
 ```css
-@import "finecss";
+@import "justcss";
 ```
 
 ### In JavaScript / TypeScript Entry Points
@@ -30,13 +30,13 @@ Import it at the top of your main stylesheet before your own styles:
 If your bundler supports CSS imports (such as Vite, Webpack, or Next.js), import it in your entry file:
 
 ```js
-import "finecss";
+import "justcss";
 ```
 
 ### Importing Specific Entry Points
 
 ```css
-@import "finecss/normalize.css";
+@import "justcss/normalize.css";
 ```
 
 ## License

@@ -12,7 +12,7 @@ A lightweight CSS reset that normalizes cross-browser defaults, box sizing, typo
 ## Installation
 
 ```bash
-npm install justcss
+npm install @hsanjaballi/justcss
 ```
 
 ## Usage
@@ -22,7 +22,7 @@ npm install justcss
 Import it at the top of your main stylesheet before your own styles:
 
 ```css
-@import "justcss";
+@import "@hsanjaballi/justcss";
 ```
 
 ### In JavaScript / TypeScript Entry Points
@@ -30,13 +30,13 @@ Import it at the top of your main stylesheet before your own styles:
 If your bundler supports CSS imports (such as Vite, Webpack, or Next.js), import it in your entry file:
 
 ```js
-import "justcss";
+import "@hsanjaballi/justcss";
 ```
 
 ### Importing Specific Entry Points
 
 ```css
-@import "justcss/normalize.css";
+@import "@hsanjaballi/justcss/normalize.css";
 ```
 
 ## License
